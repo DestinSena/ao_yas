@@ -1,0 +1,9 @@
+streamlit>=1.36
+pandas
+openpyxl
+pdfplumber
+python-docx
+Pillow
+pypdfium2
+pytesseract
+xlrd
